@@ -1,0 +1,48 @@
+{
+  "n_days_overlap": 3396,
+  "n_days_diff_gt_0_5pct": 447,
+  "pct_days_diff_gt_0_5pct": 0.13162544169611307,
+  "max_abs_rel_diff": 0.06227714616229604,
+  "median_abs_rel_diff": 0.0007540575694538269,
+  "first_day_overlap": "2017-01-01",
+  "last_day_overlap": "2026-04-19",
+  "worst_5_disagreements": [
+    {
+      "date": "2017-12-07 00:00:00",
+      "close_p": 17899.69921875,
+      "close_s": 16850.31,
+      "rel_diff": 0.06227714616229604
+    },
+    {
+      "date": "2017-12-06 00:00:00",
+      "close_p": 14291.5,
+      "close_s": 13749.57,
+      "rel_diff": 0.03941432350248046
+    },
+    {
+      "date": "2017-05-08 00:00:00",
+      "close_p": 1723.3499755859375,
+      "close_s": 1664.47,
+      "rel_diff": 0.03537460908633828
+    },
+    {
+      "date": "2017-05-09 00:00:00",
+      "close_p": 1755.3599853515625,
+      "close_s": 1697.5,
+      "rel_diff": 0.03408541110548601
+    },
+    {
+      "date": "2017-12-30 00:00:00",
+      "close_p": 12952.2001953125,
+      "close_s": 12531.52,
+      "rel_diff": 0.033569766102795155
+    }
+  ],
+  "primary_source": "yahoo_chart_v8_BTC-USD",
+  "secondary_source": "cryptocompare_histoday",
+  "primary_first": "2017-01-01",
+  "primary_last": "2026-04-20",
+  "primary_rows": 3397,
+  "primary_sha256": "3e5d56a73b98693ca28d47245cbd46cbf23079ebf780cfc34d02772bed5419ff",
+  "secondary_sha256": "30241a4b29d953eef667b56c2d406fef8e50ce218236a309dc5caa18e44bcb90"
+}

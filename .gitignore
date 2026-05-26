@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Large derived artifacts (regeneratable from src/)
+# perf_matrix.npy is 155MB — exceeds GitHub's 100MB hard limit.
+artifacts/perf_matrix.npy

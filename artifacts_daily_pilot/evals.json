@@ -1,0 +1,116 @@
+{
+  "E1_baseline_independent": {
+    "pass": true,
+    "detail": {
+      "fast": 0.3952802359882006,
+      "slow": 0.3952802359882006,
+      "diff": 0.0
+    }
+  },
+  "E2_recovery_tensor_random": {
+    "pass": true,
+    "detail": {
+      "n_samples": 50,
+      "n_errors": 0,
+      "first_errors": []
+    }
+  },
+  "E3_drop_events_inspect": {
+    "pass": true,
+    "detail": {
+      "first_events": [
+        {
+          "date": "2017-03-18",
+          "close": 973.8179931640624,
+          "sp": 1170.9056599934895,
+          "ratio": 0.831679294444163,
+          "expected_max": 0.9
+        },
+        {
+          "date": "2017-07-14",
+          "close": 2233.340087890625,
+          "sp": 2545.3756754557294,
+          "ratio": 0.877410792216659,
+          "expected_max": 0.9
+        },
+        {
+          "date": "2017-09-13",
+          "close": 3882.590087890625,
+          "sp": 4343.882666015625,
+          "ratio": 0.8938063908277443,
+          "expected_max": 0.9
+        },
+        {
+          "date": "2017-12-30",
+          "close": 12952.2001953125,
+          "sp": 15241.57998046875,
+          "ratio": 0.8497938016865728,
+          "expected_max": 0.9
+        },
+        {
+          "date": "2018-01-11",
+          "close": 13405.7998046875,
+          "sp": 15881.88330078125,
+          "ratio": 0.8440938364046568,
+          "expected_max": 0.9
+        }
+      ],
+      "n_total": 34
+    }
+  },
+  "E4_softest_hypothesis": {
+    "pass": true,
+    "detail": {
+      "cell": {
+        "N": 90,
+        "PP": 2.0,
+        "UP": 3.0,
+        "X": 21,
+        "n_events": 37,
+        "p_conditional": 0.7567567567567568,
+        "p_baseline": 0.7414099526066351,
+        "p_value_raw": 0.5021087119343974,
+        "n_success": 28,
+        "mean_bounce_pct": 0.1444675120327966,
+        "median_bounce_pct": 0.0999964574831611,
+        "p_value_bonferroni": 1.0,
+        "reject_bonf_05": false,
+        "p_value_bh": 0.5571343242011807,
+        "reject_bh_05": false
+      },
+      "diff": 0.015346804150121685
+    }
+  },
+  "E5_strictest_hypothesis": {
+    "pass": true,
+    "detail": {
+      "max_n_events": 15,
+      "rows": [
+        {
+          "N": 7,
+          "PP": 18.0,
+          "UP": 10.0,
+          "X": 1,
+          "n_events": 12,
+          "p_conditional": 0.5
+        },
+        {
+          "N": 30,
+          "PP": 18.0,
+          "UP": 10.0,
+          "X": 1,
+          "n_events": 15,
+          "p_conditional": 0.2
+        },
+        {
+          "N": 90,
+          "PP": 18.0,
+          "UP": 10.0,
+          "X": 1,
+          "n_events": 12,
+          "p_conditional": 0.16666666666666666
+        }
+      ]
+    }
+  }
+}

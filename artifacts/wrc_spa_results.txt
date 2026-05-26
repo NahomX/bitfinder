@@ -1,0 +1,7 @@
+T=20268 K=2000 n_boot=3000 block_mean=12.0
+White RC: V_obs=0.5870 p=0.0003
+SPA T_obs=5.6954
+SPA consistent p=0.0003
+SPA upper p=0.0003
+SPA lower p=0.0003
+verdict: REJECT H0 at alpha=0.001 - very strong evidence

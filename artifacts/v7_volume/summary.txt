@@ -1,0 +1,93 @@
+==============================================================================
+VARIANT v7: VOLUME-CONDITIONED DROP EVENTS -- SUMMARY
+==============================================================================
+Volume class: strictly-trailing 180-bar (30d) median of 4h volume.
+  high-vol drop = signal-bar volume >  trailing median
+  low-vol  drop = signal-bar volume <= trailing median
+Grid = 505,440 cells; Bonferroni per-subset across full grid.
+Excluded events (no trailing median): 674/96207
+
+-- v4-REGION CELLS (N=7d=42 bars) --
+   PP    UP      X |  n_all   p_all |   n_hi    p_hi |   n_lo    p_lo |    base
+  8.0   0.5     1d |     83   80.7% |     80   82.5% |      3   33.3% |   62.1%
+  8.0   0.5     4d |     83   91.6% |     80   92.5% |      3   66.7% |   81.7%
+  8.0   1.0     1d |     83   72.3% |     80   73.8% |      3   33.3% |   48.5%
+  8.0   1.0     4d |     83   86.7% |     80   88.8% |      3   33.3% |   74.2%
+  8.0   1.5     1d |     83   61.4% |     80   62.5% |      3   33.3% |   38.5%
+  8.0   1.5     4d |     83   79.5% |     80   81.2% |      3   33.3% |   66.8%
+  8.5   0.5     1d |     78   82.1% |     74   82.4% |      4   75.0% |   62.1%
+  8.5   0.5     4d |     78   91.0% |     74   90.5% |      4  100.0% |   81.7%
+  8.5   1.0     1d |     78   74.4% |     74   74.3% |      4   75.0% |   48.5%
+  8.5   1.0     4d |     78   85.9% |     74   86.5% |      4   75.0% |   74.2%
+  8.5   1.5     1d |     78   62.8% |     74   62.2% |      4   75.0% |   38.5%
+  8.5   1.5     4d |     78   80.8% |     74   81.1% |      4   75.0% |   66.8%
+  9.0   0.5     1d |     73   84.9% |     70   85.7% |      3   66.7% |   62.1%
+  9.0   0.5     4d |     73   91.8% |     70   91.4% |      3  100.0% |   81.7%
+  9.0   1.0     1d |     73   82.2% |     70   82.9% |      3   66.7% |   48.5%
+  9.0   1.0     4d |     73   89.0% |     70   90.0% |      3   66.7% |   74.2%
+  9.0   1.5     1d |     73   67.1% |     70   67.1% |      3   66.7% |   38.5%
+  9.0   1.5     4d |     73   83.6% |     70   84.3% |      3   66.7% |   66.8%
+  9.5   0.5     1d |     67   79.1% |     64   81.2% |      3   33.3% |   62.1%
+  9.5   0.5     4d |     67   91.0% |     64   90.6% |      3  100.0% |   81.7%
+  9.5   1.0     1d |     67   74.6% |     64   76.6% |      3   33.3% |   48.5%
+  9.5   1.0     4d |     67   86.6% |     64   87.5% |      3   66.7% |   74.2%
+  9.5   1.5     1d |     67   61.2% |     64   62.5% |      3   33.3% |   38.5%
+  9.5   1.5     4d |     67   80.6% |     64   81.2% |      3   66.7% |   66.8%
+ 10.0   0.5     1d |     58   84.5% |     55   87.3% |      3   33.3% |   62.1%
+ 10.0   0.5     4d |     58   93.1% |     55   94.5% |      3   66.7% |   81.7%
+ 10.0   1.0     1d |     58   75.9% |     55   78.2% |      3   33.3% |   48.5%
+ 10.0   1.0     4d |     58   89.7% |     55   92.7% |      3   33.3% |   74.2%
+ 10.0   1.5     1d |     58   63.8% |     55   65.5% |      3   33.3% |   38.5%
+ 10.0   1.5     4d |     58   82.8% |     55   85.5% |      3   33.3% |   66.8%
+
+-- EXACT v4 WINNER CELL (N=7d, PP=9.0, UP=1.0) --
+X=1d: all  n= 73 p= 82.2% praw=2.56e-09 pbonf=1.29e-03
+        hi   n= 70 p= 82.9% praw=2.58e-09 pbonf=1.31e-03
+        lo   n=  3 p= 66.7% praw=4.77e-01 pbonf=1.00e+00
+        baseline p= 48.5%
+X=4d: all  n= 73 p= 89.0% praw=1.45e-03 pbonf=1.00e+00
+        hi   n= 70 p= 90.0% praw=8.72e-04 pbonf=1.00e+00
+        lo   n=  3 p= 66.7% praw=8.34e-01 pbonf=1.00e+00
+        baseline p= 74.2%
+
+-- OVERALL (sample-adequacy n>=30 within each subset) --
+Cells with n>=30 in ALL three subsets simultaneously: 28,360 of 505,440
+  mean p_cond  all=19.81%  hi=19.35%  lo=22.25%
+  mean(p_hi - p_all) = -0.46 pp  median = -0.09 pp
+  mean(p_hi - p_lo)  = -2.89 pp  median = -0.51 pp
+  cells where p_hi > p_all: 7775/28360 (27.4%)
+  Wilcoxon signed-rank (p_hi vs p_lo, paired by cell): p=0.000e+00  (n_nonzero=22793)
+
+-- BONFERRONI SURVIVORS (reject_bonf & n>=30 & p_cond>=0.80) --
+  all: 32 survivors
+   hi: 36 survivors
+   lo: 0 survivors
+==============================================================================
+
+-- INTERPRETATION / CRITICAL CAVEAT --
+The hi/lo split is severely UNBALANCED at drop events, because drops are
+intrinsically volume-spiky. At v4-region PP values the low-vol category is
+nearly empty:
+    PP= 3%: n=224  hi=201  lo= 23  (low-frac 10%)
+    PP= 5%: n=137  hi=129  lo=  8  (low-frac  6%)
+    PP= 7%: n= 98  hi= 95  lo=  3  (low-frac  3%)
+    PP= 9%: n= 73  hi= 70  lo=  3  (low-frac  4%)
+    PP=12%: n= 38  hi= 38  lo=  0  (low-frac  0%)
+At PP=9%, the signal-bar volume/trailing-median ratio has median 2.67 and a
+10th percentile of 1.38 -- i.e. a >=9% drop almost ALWAYS prints above-median
+volume. So in the v4 region, "high-vol events" are essentially identical to
+"all events" (70 of 73), and the low-vol bucket (n=3) is too small to test.
+
+The "n>=30 in all three subsets" requirement is ONLY satisfiable at shallow
+dips PP=1.0-3.5%. In that shallow-dip region high-vol bounces slightly WORSE
+than low-vol (PP>=3 subset: p_hi 21.2% vs p_lo 27.7%, -6.5pp; Wilcoxon p~0).
+This is the opposite of the capitulation hypothesis, but it concerns shallow
+1-3.5% dips, NOT the deep capitulation-style drops the hypothesis is about.
+
+VERDICT: high-volume conditioning does NOT strengthen the v4 bounce edge. For
+deep drops it is REDUNDANT (drops are already high-volume by construction); for
+shallow dips, where a real low-vol sample exists, high volume slightly WEAKENS
+the bounce rate. A simple above/below-median split cannot isolate a
+capitulation effect within the v4 region -- it would need a within-high-volume
+gradient (e.g. top-quartile vs rest of drop events).
+==============================================================================

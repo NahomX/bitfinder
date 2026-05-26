@@ -1,0 +1,22 @@
+{
+  "grid_size": 505440,
+  "bonferroni_alpha_per_test": 9.892371003482115e-08,
+  "total_events_strict": 96207,
+  "total_events_window_expiry_summed_over_X": 5565339,
+  "window_expiry_bonf_reject": 50360,
+  "window_expiry_bh_reject": 189223,
+  "window_expiry_survivors_n30_p80": 140,
+  "strict_bonf_reject": 2218,
+  "strict_survivors_n30_p80": 32,
+  "extra_event_quality": {
+    "n_cells_compared": 7836,
+    "pooled_p_strict": 0.6006257298532235,
+    "pooled_p_shared": 0.5595603497127549,
+    "pooled_p_extra": 0.37202170243304583,
+    "mean_p_strict": 0.6152390612502382,
+    "mean_p_shared": 0.6130715124543386,
+    "mean_p_extra": 0.6119719675563523,
+    "mean_extra_minus_strict": -0.0032670936938860146,
+    "pooled_extra_minus_strict": -0.22860402742017766
+  }
+}

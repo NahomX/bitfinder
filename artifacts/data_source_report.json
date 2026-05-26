@@ -1,0 +1,32 @@
+{
+  "n_bars_overlap": 4363,
+  "n_bars_diff_gt_0_5pct": 1,
+  "pct_bars_diff_gt_0_5pct": 0.00022920009168003668,
+  "max_abs_rel_diff": 0.008741477612535345,
+  "median_abs_rel_diff": 0.00010412187480801702,
+  "first_overlap": "2024-04-30 04:00:00",
+  "last_overlap": "2026-04-29 20:00:00",
+  "by_year": {
+    "2024": {
+      "n": 1470,
+      "pct_gt_0_5": 0.0006802721088435374,
+      "median": 0.00010377446029291208
+    },
+    "2025": {
+      "n": 2181,
+      "pct_gt_0_5": 0.0,
+      "median": 0.00010419622487308054
+    },
+    "2026": {
+      "n": 712,
+      "pct_gt_0_5": 0.0,
+      "median": 0.00010434251708763904
+    }
+  },
+  "primary_source": "cryptocompare_histohour_aggregated_to_4h",
+  "secondary_source": "bitstamp_v2_ohlc_aggregated_to_4h",
+  "primary_rows": 20436,
+  "primary_first": "2017-01-01 00:00:00",
+  "primary_last": "2026-04-29 20:00:00",
+  "primary_sha256": "cbc4962e88ef8165c0d1c4ce5dd8216a6a8c3be109737fba491aa6c3e4f1c769"
+}
